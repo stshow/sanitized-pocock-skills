@@ -19,3 +19,4 @@ Every skill on this branch that is changed from the Upstream, with its Patch log
 | skills/in-progress/chief-of-staff | 2 | [patches.md](skills/in-progress/chief-of-staff/patches.md) |
 | skills/in-progress/claude-handoff | 2 | [patches.md](skills/in-progress/claude-handoff/patches.md) |
 | skills/in-progress/setup-ts-deep-modules | 2 | [patches.md](skills/in-progress/setup-ts-deep-modules/patches.md) |
+| skills/misc/git-guardrails-claude-code | 1 | [patches.md](skills/misc/git-guardrails-claude-code/patches.md) |

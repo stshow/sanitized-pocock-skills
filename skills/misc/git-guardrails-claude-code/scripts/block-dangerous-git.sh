@@ -1,7 +1,11 @@
 #!/bin/bash
 
 INPUT=$(cat)
-COMMAND=$(echo "$INPUT" | jq -r '.tool_input.command')
+if ! COMMAND=$(printf '%s' "$INPUT" | jq -er '.tool_input.command | strings'); then
+  echo "BLOCKED: could not parse hook input (is jq installed?). Refusing to run the command." >&2
+  exit 2
+fi
+COMMAND=$(printf '%s' "$COMMAND" | tr -s '[:space:]' ' ')
 
 DANGEROUS_PATTERNS=(
   "git push"
