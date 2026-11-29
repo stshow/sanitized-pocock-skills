@@ -22,3 +22,4 @@ Every skill on this branch that is changed from the Upstream, with its Patch log
 | skills/misc/git-guardrails-claude-code | 1 | [patches.md](skills/misc/git-guardrails-claude-code/patches.md) |
 | skills/misc/migrate-to-shoehorn | 1 | [patches.md](skills/misc/migrate-to-shoehorn/patches.md) |
 | skills/misc/setup-pre-commit | 1 | [patches.md](skills/misc/setup-pre-commit/patches.md) |
+| skills/productivity/handoff | 1 | [patches.md](skills/productivity/handoff/patches.md) |
